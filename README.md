@@ -47,7 +47,7 @@ Get Arterial Doppler Ultrasound at Heart Point
 
 Taking care of your vascular health starts with understanding your circulation. At Heart Point, learn more about Arterial Doppler Ultrasound and available diagnostic services.
 
-Book or learn more: Arterial Doppler Ultrasound at Heart Point
+Book or learn more:  Arterial Doppler Ultrasound at Heart Point
 
 FAQs
 
